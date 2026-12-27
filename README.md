@@ -6,6 +6,7 @@ Bazel integration for Neovim: browse, run, test, and build bazel targets from a
 [snacks.nvim](https://github.com/folke/snacks.nvim) picker, with streaming
 output and LSP support for bazel-managed dependencies.
 
+![Filtering Bazel targets, previewing the BUILD definition, and running a passing Python test in Neovim](media/bzl.nvim.gif)
 
 ## Features
 
